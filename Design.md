@@ -67,7 +67,7 @@ stateDiagram-v2
 | 1 | Setup | Admin configures the game | Admin submits config; game + code created |
 | 2 | Joining | Players submit self hints, then join via code | Admin clicks **Start Game** (host can start solo, or with a full crew) — this is also when the imposter is randomly picked |
 | 3 | Gameplay | All players (incl. admin) play the map | Admin clicks **End Gameplay** |
-| 4 | Reflection | Team reviews all questions & answers together | Admin clicks **Start Voting** |
+| 4 | Reflection | Team reviews all questions & answers together | Admin clicks **Catch the imposter** |
 | 5 | Voting | Every player (incl. admin) votes for who they think the imposter is | All votes submitted **or** vote timer expires |
 | 6 | Reveal | Votes then imposter are revealed to everyone | Admin clicks **End Game** |
 | 7 | End | Everyone views game summary | — (game is read-only) |
@@ -210,7 +210,7 @@ The full pool is authored during implementation and reviewed by the team; it mus
 - All clients show a synchronized review view: the list of solved rooms with room type, question, answer, and answering player. By default these are grouped by room type (i.e. by retro category); the admin can switch the whole room to a **Topic view** (see 9.2.2).
 - The admin drives discussion verbally (the team is expected to be in a call or co-located); the admin's client controls a shared "currently highlighted room" pointer so all screens focus on the same item.
 - Unsolved rooms and clue texts are **not** shown here.
-- Admin advances with **Start Voting**.
+- Admin advances with **Catch the imposter**.
 
 #### 9.2.1 Reactions
 

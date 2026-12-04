@@ -574,21 +574,21 @@ function wireButtons() {
 
   $('btn-end-gameplay').onclick = async () => {
     sfx.click();
-    if (await confirmDialog('End gameplay?', 'The map will be frozen and the crew moves to reflection.', 'End Gameplay')) {
+    if (await confirmDialog('Advance to reflection?', 'The map will be frozen and the crew moves to reflection.', 'Advance to Reflection')) {
       await game.setPhase('reflection');
     }
   };
 
   $('btn-start-voting').onclick = async () => {
     sfx.click();
-    if (await confirmDialog('Start voting?', 'All discovered clues will be revealed and the vote timer starts.', 'Start Voting')) {
+    if (await confirmDialog('Catch the imposter?', 'All discovered clues will be revealed and the vote timer starts.', 'Catch the imposter')) {
       await game.setPhase('voting');
     }
   };
 
   $('btn-end-game').onclick = async () => {
     sfx.click();
-    if (await confirmDialog('End game?', 'Everyone moves to the final summary.', 'End Game')) {
+    if (await confirmDialog('Continue to summary?', 'Everyone moves to the final summary.', 'Continue to Summary')) {
       await game.setPhase('end');
     }
   };

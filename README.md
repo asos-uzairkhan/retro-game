@@ -61,16 +61,16 @@ The host creates the game, shares the code, and drives the retro forward. The ho
 - You play like everyone else: move around the map, answer questions to unlock rooms, look for clues.
 - Watch the HUD for rooms solved and clues found — there's no rush, but keep an eye on team energy.
 - Optional background music is available (play/pause, track picker, volume) if your team likes ambience.
-- When the timebox is up (or the map is done), click **End Gameplay**. It's fine to end with rooms still unsolved.
+- When the timebox is up (or the map is done), click **Advance to Reflection**. It's fine to end with rooms still unsolved.
 
 ### 4. Reflection
 
 - The map freezes and everyone sees the same synced view: every solved room's question, answer, and who answered it.
-- By default answers are grouped by retro category. With lots of answers, use the **Group by** toolbar to switch to **🧩 Topic** — similar answers (e.g. everything about deployments, or meetings) are clustered together so you can discuss them in one go. Grouping is automatic and approximate, so you can **rename** a topic, **move** an answer to another (or a new) topic, or click **Regroup** to start over. Everyone's screen follows your choice.
+- By default answers are grouped by topic. Use the **Group by** toolbar to switch to **🚪 Room type** (retro category). Topic grouping — similar answers (e.g. everything about deployments, or meetings) are clustered together so you can discuss them in one go. Grouping is automatic and approximate, so you can **rename** a topic, **move** an answer to another (or a new) topic, or click **Regroup** to start over. Everyone's screen follows your choice.
 - As host, click through rooms to set a shared **highlighted room** — everyone's screen follows your pointer, so you can drive the discussion out loud (a call or same-room setup helps here).
 - Players can react to any answer (👍 🙋 ❤️ 🎉 😂 🤔) — only reactions someone has used are shown, and the ➕ button adds a new one. It's a quick way to see which items resonate most and deserve discussion time.
 - Optionally, type a short **action** against any discussed item — it's recorded and shown in the final summary as a dedicated Actions section.
-- When discussion is done, click **Start Voting**.
+- When discussion is done, click **Catch the imposter**.
 
 ### 5. Voting
 
@@ -80,7 +80,7 @@ The host creates the game, shares the code, and drives the retro forward. The ho
 ### 6. Reveal & End
 
 - Click **Reveal imposter** for the dramatic countdown and result banner.
-- Click **End Game** when everyone's seen the reveal — this opens the read-only summary for everyone, including the **Copy summary as Markdown** button to paste your retro output into the team wiki.
+- Click **Continue to Summary** when everyone's seen the reveal — this opens the read-only summary for everyone, including the **Copy summary as Markdown** button to paste your retro output into the team wiki.
 
 ### Other host powers
 

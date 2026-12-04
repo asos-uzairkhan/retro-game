@@ -172,7 +172,7 @@ function topicLayout() {
 }
 
 function reflectionLayout() {
-  if (state.meta.reflectionView === 'topic') return { view: 'topic', groups: topicLayout() };
+  if (state.meta.reflectionView !== 'type') return { view: 'topic', groups: topicLayout() };
   return {
     view: 'type',
     groups: solvedRoomsGrouped().map((g) => ({
@@ -312,6 +312,8 @@ function nameTopicModal(title, initial) {
   });
 }
 
+let autoGrouping = false;
+
 async function runTopicGrouping({ andSwitch }) {
   const items = solvedRoomsFlat().map((r) => ({ id: r.id, text: r.answer }));
   const topicGroups = {};
@@ -443,6 +445,10 @@ export function renderReflection() {
   const admin = isAdmin();
   const { view, groups } = reflectionLayout();
   currentGroupKeys = new Set(groups.map((g) => g.key));
+  if (admin && view === 'topic' && !state.meta.topicGroups && !autoGrouping) {
+    autoGrouping = true;
+    runTopicGrouping({ andSwitch: false }).catch(() => {}).finally(() => { autoGrouping = false; });
+  }
 
   document.getElementById('reflection-hint').textContent = admin
     ? 'Click an item to highlight it on every screen. React to answers below, vote for the groups most worth discussing, and record an action against anything that needs follow-up.'
